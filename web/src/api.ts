@@ -1,6 +1,6 @@
 import type { DashboardResponse, LinkSuggestionItem, Question, UploadResponse } from "./types";
 
-export const API = import.meta.env.VITE_API_URL ?? "http://localhost:8000";
+export const API = (import.meta.env.VITE_API_URL ?? "http://localhost:8000").replace(/\/+$/, "");
 
 export async function checkHealth(): Promise<{ status: string }> {
   const res = await fetch(`${API}/health`);
