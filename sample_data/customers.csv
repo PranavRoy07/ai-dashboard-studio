@@ -1,0 +1,151 @@
+customer_id,customer_name,segment,country,signup_date
+C0001,Olivia Chen,Mid-Market,United States,2024-10-17
+C0002,Maya Sharma,Mid-Market,India,2025-02-25
+C0003,Kabir Nair,Enterprise,Canada,2023-11-20
+C0004,Zara Taylor,Mid-Market,United Kingdom,2024-08-03
+C0005,Zara Gupta,SMB,India,2024-02-10
+C0006,Ananya Taylor,SMB,India,2023-05-23
+C0007,Kabir Gupta,SMB,United States,2024-08-21
+C0008,Liam Singh,Enterprise,India,2023-05-22
+C0009,Rohan Miller,Enterprise,Germany,2023-04-23
+C0010,Priya Verma,Mid-Market,Canada,2024-09-02
+C0011,Vikram Chen,Startup,India,2024-06-25
+C0012,Priya Miller,Startup,Germany,2025-01-08
+C0013,Noah Mehta,Enterprise,United States,2025-02-26
+C0014,Aarav Taylor,Startup,India,2024-04-09
+C0015,Maya Deshmukh,SMB,India,2024-05-27
+C0016,Vikram Wilson,SMB,United Kingdom,2024-10-02
+C0017,Meera Brown,Enterprise,Canada,2023-06-06
+C0018,Zara Sharma,SMB,United States,2024-06-27
+C0019,Zara Mehta,Startup,Singapore,2023-04-25
+C0020,Ananya Sharma,Mid-Market,United Kingdom,2023-11-11
+C0021,Priya Taylor,Mid-Market,India,2023-03-22
+C0022,Liam Brown,Enterprise,United Kingdom,2025-02-17
+C0023,Rohan Nair,SMB,United Kingdom,2024-07-16
+C0024,Zara Chen,SMB,Germany,2023-08-05
+C0025,Vikram Verma,Startup,United Kingdom,2024-12-31
+C0026,Zara Chen,Mid-Market,India,2024-03-24
+C0027,Meera Sharma,SMB,India,2023-03-07
+C0028,Aarav Patel,SMB,India,2023-08-14
+C0029,Zara Sharma,Startup,India,2023-03-11
+C0030,Vikram Miller,Mid-Market,United Kingdom,2023-09-01
+C0031,Zara Gupta,SMB,United States,2025-01-10
+C0032,Neha Brown,Mid-Market,India,2025-03-14
+C0033,Kabir Mehta,Mid-Market,United States,2024-11-05
+C0034,Aarav Miller,SMB,United Kingdom,2025-01-16
+C0035,Kabir Taylor,Mid-Market,Singapore,2023-03-04
+C0036,Ananya Kulkarni,SMB,India,2023-09-12
+C0037,Vikram Singh,Mid-Market,Canada,2023-07-07
+C0038,Maya Wilson,Startup,India,2024-03-29
+C0039,Liam Wilson,Enterprise,India,2024-10-29
+C0040,Lucas Kulkarni,Enterprise,United States,2025-02-10
+C0041,Lucas Verma,Startup,India,2023-08-07
+C0042,Kabir Nair,Startup,Germany,2023-01-03
+C0043,Kabir Taylor,Startup,Canada,2023-10-20
+C0044,Noah Taylor,Mid-Market,India,2024-07-23
+C0045,Aarav Smith,SMB,India,2023-08-11
+C0046,Aarav Sharma,SMB,United States,2023-11-18
+C0047,Liam Deshmukh,Enterprise,United States,2025-05-23
+C0048,Rohan Patel,SMB,United Kingdom,2025-05-21
+C0049,Kabir Patel,Startup,United Kingdom,2023-08-29
+C0050,Emma Sharma,SMB,United States,2024-08-15
+C0051,Emma Chen,Mid-Market,India,2024-08-20
+C0052,Olivia Mehta,Mid-Market,United States,2024-11-16
+C0053,Noah Nair,Mid-Market,Canada,2024-11-18
+C0054,Aarav Singh,SMB,United Kingdom,2023-03-16
+C0055,Priya Chen,Mid-Market,India,2023-04-13
+C0056,Zara Patel,Startup,United States,2023-12-24
+C0057,Neha Wilson,SMB,United States,2023-06-11
+C0058,Noah Chen,Enterprise,Singapore,2025-04-06
+C0059,Zara Miller,Enterprise,Singapore,2023-11-03
+C0060,Priya Gupta,Enterprise,United Kingdom,2023-09-28
+C0061,Vikram Smith,Mid-Market,United States,2023-10-06
+C0062,Noah Wilson,Mid-Market,United States,2024-12-04
+C0063,Aarav Patel,SMB,Singapore,2025-05-16
+C0064,Aarav Mehta,SMB,United Kingdom,2023-02-15
+C0065,Rohan Taylor,Mid-Market,Germany,2023-09-26
+C0066,Aarav Patel,Enterprise,Singapore,2024-07-28
+C0067,Liam Sharma,SMB,United Kingdom,2023-06-02
+C0068,Kabir Deshmukh,Enterprise,United States,2023-06-01
+C0069,Lucas Sharma,Startup,India,2025-03-26
+C0070,Noah Patel,Mid-Market,United Kingdom,2023-09-13
+C0071,Kabir Smith,SMB,Canada,2025-06-14
+C0072,Lucas Deshmukh,Startup,Singapore,2023-08-31
+C0073,Aarav Deshmukh,SMB,United States,2024-02-27
+C0074,Maya Miller,Startup,Singapore,2024-02-26
+C0075,Rohan Brown,SMB,United States,2023-10-01
+C0076,Lucas Singh,Mid-Market,Singapore,2023-02-09
+C0077,Meera Nair,SMB,Singapore,2024-04-16
+C0078,Aarav Miller,Enterprise,United States,2023-08-17
+C0079,Priya Brown,Mid-Market,United Kingdom,2025-06-04
+C0080,Noah Wilson,SMB,Canada,2024-02-14
+C0081,Zara Nair,Enterprise,Canada,2023-04-29
+C0082,Aarav Patel,SMB,United States,2023-09-29
+C0083,Meera Verma,SMB,United States,2025-03-16
+C0084,Zara Smith,Enterprise,India,2024-01-30
+C0085,Aarav Chen,Startup,United Kingdom,2024-03-22
+C0086,Olivia Taylor,SMB,United States,2025-01-06
+C0087,Noah Gupta,Mid-Market,United States,2023-03-13
+C0088,Priya Taylor,Startup,United States,2025-05-18
+C0089,Kabir Mehta,Mid-Market,United States,2024-11-13
+C0090,Ananya Verma,SMB,United States,2023-05-11
+C0091,Zara Deshmukh,SMB,United States,2025-02-05
+C0092,Lucas Sharma,Mid-Market,India,2024-07-15
+C0093,Emma Smith,SMB,United States,2025-03-15
+C0094,Noah Kulkarni,SMB,Germany,2024-03-28
+C0095,Olivia Deshmukh,SMB,United States,2025-03-26
+C0096,Noah Smith,Mid-Market,Singapore,2024-11-10
+C0097,Ananya Miller,Mid-Market,Singapore,2025-02-08
+C0098,Aarav Sharma,Mid-Market,United States,2023-05-31
+C0099,Maya Patel,Mid-Market,Singapore,2025-05-20
+C0100,Ananya Taylor,SMB,United States,2024-08-12
+C0101,Rohan Miller,SMB,Singapore,2023-09-07
+C0102,Maya Gupta,Enterprise,United States,2025-05-31
+C0103,Maya Taylor,SMB,India,2023-06-30
+C0104,Zara Wilson,Enterprise,India,2023-09-13
+C0105,Noah Chen,Startup,United Kingdom,2024-04-20
+C0106,Zara Singh,SMB,Germany,2025-02-12
+C0107,Kabir Wilson,Startup,United States,2024-05-31
+C0108,Olivia Wilson,Mid-Market,India,2023-06-12
+C0109,Lucas Miller,Mid-Market,Germany,2023-09-11
+C0110,Noah Kulkarni,Mid-Market,India,2024-05-11
+C0111,Ananya Nair,Mid-Market,Singapore,2023-10-20
+C0112,Rohan Deshmukh,Mid-Market,Germany,2023-03-24
+C0113,Ananya Patel,Mid-Market,United States,2024-12-24
+C0114,Kabir Sharma,Mid-Market,United States,2024-04-22
+C0115,Emma Taylor,Enterprise,Singapore,2025-02-27
+C0116,Kabir Singh,Enterprise,United States,2024-08-12
+C0117,Kabir Wilson,Startup,Singapore,2025-02-10
+C0118,Olivia Taylor,SMB,United Kingdom,2024-07-05
+C0119,Neha Kulkarni,Mid-Market,United States,2023-08-14
+C0120,Meera Miller,SMB,United States,2024-02-03
+C0121,Lucas Singh,Startup,Canada,2023-06-19
+C0122,Aarav Gupta,Mid-Market,United Kingdom,2024-06-30
+C0123,Priya Miller,Mid-Market,Singapore,2023-01-28
+C0124,Aarav Nair,Mid-Market,India,2023-07-06
+C0125,Meera Brown,Startup,India,2023-12-01
+C0126,Kabir Nair,SMB,United States,2025-05-01
+C0127,Liam Sharma,Startup,United States,2025-02-06
+C0128,Priya Brown,Startup,India,2024-10-27
+C0129,Ananya Kulkarni,SMB,United Kingdom,2023-02-01
+C0130,Rohan Singh,SMB,United Kingdom,2023-09-02
+C0131,Neha Taylor,Mid-Market,United States,2023-08-12
+C0132,Emma Taylor,SMB,Germany,2024-09-12
+C0133,Vikram Patel,SMB,Canada,2023-06-17
+C0134,Noah Gupta,Startup,United States,2024-08-12
+C0135,Ananya Patel,SMB,Singapore,2025-01-02
+C0136,Priya Taylor,SMB,Singapore,2023-09-06
+C0137,Maya Patel,SMB,United Kingdom,2024-09-06
+C0138,Meera Chen,Mid-Market,United States,2023-02-12
+C0139,Noah Mehta,Enterprise,United States,2024-06-02
+C0140,Priya Verma,Startup,United Kingdom,2024-05-16
+C0141,Neha Taylor,Enterprise,India,2025-04-28
+C0142,Noah Nair,SMB,Canada,2024-06-18
+C0143,Neha Singh,Mid-Market,Germany,2025-03-04
+C0144,Meera Wilson,Mid-Market,Canada,2023-10-02
+C0145,Zara Singh,Mid-Market,United States,2023-10-13
+C0146,Noah Verma,Mid-Market,United States,2024-09-16
+C0147,Rohan Singh,Mid-Market,Germany,2023-11-29
+C0148,Vikram Gupta,SMB,Singapore,2023-12-15
+C0149,Aarav Chen,Startup,India,2024-07-23
+C0150,Kabir Singh,SMB,India,2025-01-07

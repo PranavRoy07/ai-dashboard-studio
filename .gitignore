@@ -1,0 +1,12 @@
+.env
+api/.env
+web/.env
+.venv/
+api/.venv/
+node_modules/
+web/node_modules/
+web/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

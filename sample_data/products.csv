@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Analytics Pro,Analytics,138.2,38.64
+P002,Analytics Core,Analytics,114.15,41.77
+P003,Analytics Plus,Analytics,144.61,48.91
+P004,Analytics Enterprise,Analytics,154.88,39.62
+P005,Analytics Lite,Analytics,123.85,38.72
+P006,Analytics Studio,Analytics,110.43,46.21
+P007,Cloud Storage Pro,Cloud Storage,69.24,25.75
+P008,Cloud Storage Core,Cloud Storage,98.38,29.14
+P009,Cloud Storage Plus,Cloud Storage,78.31,29.57
+P010,Cloud Storage Enterprise,Cloud Storage,105.84,23.86
+P011,Cloud Storage Lite,Cloud Storage,105.67,30.64
+P012,Cloud Storage Studio,Cloud Storage,83.91,25.32
+P013,Security Pro,Security,212.23,53.23
+P014,Security Core,Security,136.16,48.61
+P015,Security Plus,Security,202.58,58.37
+P016,Security Enterprise,Security,199.03,60.8
+P017,Security Lite,Security,175.19,65.48
+P018,Security Studio,Security,161.31,57.38
+P019,Collaboration Pro,Collaboration,81.65,21.33
+P020,Collaboration Core,Collaboration,82.81,21.04
+P021,Collaboration Plus,Collaboration,77.19,17.32
+P022,Collaboration Enterprise,Collaboration,60.15,19.03
+P023,Collaboration Lite,Collaboration,54.85,18.63
+P024,Collaboration Studio,Collaboration,55.61,18.95
+P025,Hardware Pro,Hardware,275.91,127.1
+P026,Hardware Core,Hardware,240.86,120.03
+P027,Hardware Plus,Hardware,227.24,153.12
+P028,Hardware Enterprise,Hardware,277.54,138.22
+P029,Hardware Lite,Hardware,214.59,143.68
+P030,Hardware Studio,Hardware,213.57,127.77
