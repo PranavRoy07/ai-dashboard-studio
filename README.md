@@ -7,6 +7,13 @@
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=21&duration=2800&pause=850&color=118DFF&center=true&vCenter=true&width=760&lines=Combine+Multi-Sheet+CSV+%26+Excel+Reports+Automatically;Generate+Up+to+6+Interactive+Power+BI+Visuals+in+One+Click;Switch+Live+Between+17+Chart+Types+%26+4+Color+Themes;100%25+Verifiable+DuckDB+SQL+%E2%80%A2+Zero+Math+Hallucinations" alt="Animated Feature Tagline" />
 
 <p>
+  <a href="https://ai-dashboard-studio-roan.vercel.app"><strong>Launch Live App (Vercel)</strong></a> &nbsp;·&nbsp;
+  <a href="https://ai-dashboard-studio.onrender.com/health"><strong>Backend API Health (Render)</strong></a> &nbsp;·&nbsp;
+  <a href="https://ai-dashboard-studio.onrender.com/docs"><strong>Interactive API Docs (Swagger)</strong></a>
+</p>
+
+
+<p>
   <strong>React 18</strong> · <strong>TypeScript</strong> · <strong>Vite</strong> · <strong>FastAPI</strong> · <strong>DuckDB</strong> · <strong>Apache ECharts</strong> · <strong>Gemini Flash</strong> · <strong>OpenRouter Fallback</strong>
 </p>
 
